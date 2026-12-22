@@ -1,0 +1,7 @@
+Feature set,Model,CV C-index,CV SD,Test C-index,Test IPCW C (120m)
+Clinical only,CoxPH,0.6798,0.0229,0.6669,0.6654
+Clinical only,RSF,0.6878,0.0216,0.6926,0.6935
+Markers only,CoxPH,0.5743,0.0138,0.5709,0.575
+Markers only,RSF,0.5898,0.022,0.5625,0.5647
+Clinical + markers,CoxPH,0.6806,0.0235,0.6672,0.6661
+Clinical + markers,RSF,0.6892,0.0199,0.6943,0.6948
